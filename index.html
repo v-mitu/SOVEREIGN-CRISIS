@@ -13,20 +13,60 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
   <style>
+
+    :root, [data-theme="dark"] {
+      --bg: #0b0f17;
+      --text: #e2e8f0;
+      --text-strong: #ffffff;
+      --muted: #94a3b8;
+      --panel-bg: rgba(15, 23, 42, 0.92);
+      --panel-border: rgba(51, 65, 85, 0.85);
+      --grid-line: rgba(30, 41, 59, 0.35);
+      --surface-1: #0f172a;
+      --surface-2: #1e293b;
+      --surface-3: #334155;
+      --border-subtle: #334155;
+      --overlay: rgba(0, 0, 0, 0.78);
+      --thumb-border: #0f172a;
+      --scroll-track: #0f172a;
+      --scroll-thumb: #334155;
+      --chart-legend: #cbd5e1;
+      --chart-tick: #94a3b8;
+      --chart-grid: rgba(51, 65, 85, 0.35);
+    }
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --text-strong: #0f172a;
+      --muted: #475569;
+      --panel-bg: rgba(255, 255, 255, 0.96);
+      --panel-border: #cbd5e1;
+      --grid-line: rgba(148, 163, 184, 0.25);
+      --surface-1: #ffffff;
+      --surface-2: #f1f5f9;
+      --surface-3: #e2e8f0;
+      --border-subtle: #cbd5e1;
+      --overlay: rgba(15, 23, 42, 0.45);
+      --thumb-border: #ffffff;
+      --scroll-track: #f1f5f9;
+      --scroll-thumb: #94a3b8;
+      --chart-legend: #334155;
+      --chart-tick: #475569;
+      --chart-grid: rgba(15, 23, 42, 0.10);
+    }
+
     body {
       font-family: 'Inter', 'Noto Sans JP', sans-serif;
-      background-color: #0b0f17;
-      color: #e2e8f0;
+      background-color: var(--bg);
+      color: var(--text);
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
-    .tabular-nums {
-      font-variant-numeric: tabular-nums;
-    }
-    /* Custom Range Slider */
+    .tabular-nums { font-variant-numeric: tabular-nums; }
     input[type="range"] {
       -webkit-appearance: none;
       appearance: none;
       height: 6px;
-      background: #1e293b;
+      background: var(--surface-3);
       border-radius: 9999px;
       outline: none;
     }
@@ -36,30 +76,105 @@
       width: 18px;
       height: 18px;
       border-radius: 50%;
-      background: #38bdf8;
+      background: #0284c7;
       cursor: pointer;
-      border: 2px solid #0f172a;
-      box-shadow: 0 0 8px rgba(56, 189, 248, 0.5);
+      border: 2px solid var(--thumb-border);
+      box-shadow: 0 0 8px rgba(2, 132, 199, 0.35);
     }
     input[type="range"]:disabled::-webkit-slider-thumb {
-      background: #475569;
+      background: #94a3b8;
       box-shadow: none;
       cursor: not-allowed;
     }
     .glass-panel {
-      background: rgba(15, 23, 42, 0.9);
-      border: 1px solid rgba(51, 65, 85, 0.8);
+      background: var(--panel-bg);
+      border: 1px solid var(--panel-border);
       backdrop-filter: blur(8px);
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
     }
     .terminal-grid {
-      background-image: linear-gradient(to right, rgba(30, 41, 59, 0.35) 1px, transparent 1px),
-                        linear-gradient(to bottom, rgba(30, 41, 59, 0.35) 1px, transparent 1px);
+      background-image: linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+                        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
       background-size: 28px 28px;
     }
-    /* Scrollbar styling */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
-    ::-webkit-scrollbar-track { background: #0f172a; }
-    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+    ::-webkit-scrollbar-track { background: var(--scroll-track); }
+    ::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 9999px; }
+
+    [data-theme="light"] .bg-slate-950\/60,
+    [data-theme="light"] .bg-slate-900\/95,
+    [data-theme="light"] .bg-slate-900\/90,
+    [data-theme="light"] .bg-slate-900\/80,
+    [data-theme="light"] .bg-slate-900\/70,
+    [data-theme="light"] .bg-slate-900\/60,
+    [data-theme="light"] .bg-slate-900 {
+      background-color: #f8fafc !important;
+      color: #0f172a !important;
+    }
+    [data-theme="light"] .bg-slate-800\/80,
+    [data-theme="light"] .bg-slate-800 {
+      background-color: #e2e8f0 !important;
+      color: #0f172a !important;
+    }
+    [data-theme="light"] .hover\:bg-slate-700:hover {
+      background-color: #cbd5e1 !important;
+    }
+    [data-theme="light"] .border-slate-800,
+    [data-theme="light"] .border-slate-700\/90,
+    [data-theme="light"] .border-slate-700\/80,
+    [data-theme="light"] .border-slate-700,
+    [data-theme="light"] .border-slate-600 {
+      border-color: #cbd5e1 !important;
+    }
+    [data-theme="light"] .text-white,
+    [data-theme="light"] .text-slate-100,
+    [data-theme="light"] .text-slate-200 {
+      color: #0f172a !important;
+    }
+    [data-theme="light"] .text-slate-300,
+    [data-theme="light"] .text-slate-400 {
+      color: #475569 !important;
+    }
+    [data-theme="light"] .bg-black\/85,
+    [data-theme="light"] .bg-black\/80,
+    [data-theme="light"] .bg-black\/75 {
+      background-color: var(--overlay) !important;
+    }
+    [data-theme="light"] .bg-sky-950\/80,
+    [data-theme="light"] .bg-sky-950\/70 {
+      background-color: #e0f2fe !important;
+      color: #0369a1 !important;
+    }
+    [data-theme="light"] .text-sky-200,
+    [data-theme="light"] .text-sky-300 {
+      color: #0369a1 !important;
+    }
+    [data-theme="light"] .text-emerald-300,
+    [data-theme="light"] .text-emerald-400 {
+      color: #15803d !important;
+    }
+    [data-theme="light"] .text-amber-300,
+    [data-theme="light"] .text-amber-400 {
+      color: #b45309 !important;
+    }
+    [data-theme="light"] .text-rose-200,
+    [data-theme="light"] .text-rose-300,
+    [data-theme="light"] .text-rose-400 {
+      color: #b91c1c !important;
+    }
+    [data-theme="light"] .bg-rose-950\/80 {
+      background-color: #fef2f2 !important;
+      color: #b91c1c !important;
+    }
+    [data-theme="light"] .bg-gradient-to-r.from-sky-500.to-blue-600,
+    [data-theme="light"] .bg-rose-600 {
+      color: #ffffff !important;
+    }
+    [data-theme="light"] .bg-gradient-to-r.from-sky-500.to-blue-600 *,
+    [data-theme="light"] .bg-rose-600 * {
+      color: #ffffff !important;
+    }
+
   </style>
 </head>
 <body class="min-h-screen terminal-grid flex flex-col">
@@ -82,6 +197,9 @@
         </div>
         <button id="openArchiveBtn" class="self-start md:self-auto px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-sm font-bold text-slate-200 transition flex items-center gap-2">
           <span>🏆</span> 歴史アーカイブ（称号図鑑）
+        </button>
+        <button id="themeToggleSetupBtn" class="self-start md:self-auto px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-sm font-bold text-slate-200 transition flex items-center gap-2" title="ライトモード / ダークモード切替">
+          <span class="theme-icon">☀️</span> <span class="theme-label">ライトモード</span>
         </button>
         <button id="openGuideSetupBtn" class="self-start md:self-auto px-4 py-2.5 rounded-xl bg-sky-950/70 hover:bg-sky-900 border border-sky-500/40 text-sm font-bold text-sky-200 transition flex items-center gap-2">
           <span>📘</span> 操作説明・チュートリアル
@@ -171,6 +289,9 @@
         </div>
         <button id="backToTitleBtn" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-[11px] font-bold text-slate-300 transition">
           中断
+        </button>
+        <button id="themeToggleGameBtn" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-[11px] font-bold text-slate-200 transition" title="ライトモード / ダークモード切替">
+          <span class="theme-icon">☀️</span> <span class="theme-label">ライト</span>
         </button>
         <button id="openGuideGameBtn" class="px-2.5 py-1.5 rounded-lg bg-sky-950/80 hover:bg-sky-900 border border-sky-500/40 text-[11px] font-bold text-sky-200 transition" title="操作説明・チュートリアルを開く">
           📘 ガイド
@@ -1432,9 +1553,26 @@
     }
 
     // ---------- CHART.JS ----------
+    function getChartColors() {
+      const isLight = (document.documentElement.dataset.theme || 'dark') === 'light';
+      return {
+        legend: isLight ? '#334155' : '#cbd5e1',
+        tick: isLight ? '#475569' : '#94a3b8',
+        grid: isLight ? 'rgba(15, 23, 42, 0.10)' : 'rgba(51, 65, 85, 0.35)',
+        debtLine: isLight ? '#d97706' : '#f59e0b',
+        debtFill: isLight ? 'rgba(217, 119, 6, 0.12)' : 'rgba(245, 158, 11, 0.10)',
+        balanceLine: isLight ? '#0284c7' : '#38bdf8',
+        inflLine: isLight ? '#dc2626' : '#f43f5e',
+        rateLine: isLight ? '#15803d' : '#10b981',
+        fxLine: isLight ? '#7c3aed' : '#a78bfa',
+        fxResLine: isLight ? '#0284c7' : '#38bdf8'
+      };
+    }
+
     function initChart() {
       const ctx = document.getElementById('mainChart').getContext('2d');
       if (chartInstance) chartInstance.destroy();
+      const c = getChartColors();
       chartInstance = new Chart(ctx, {
         type: 'line',
         data: { labels: [], datasets: [] },
@@ -1443,12 +1581,12 @@
           maintainAspectRatio: false,
           interaction: { mode: 'index', intersect: false },
           plugins: {
-            legend: { labels: { color: '#cbd5e1', font: { size: 11 } } }
+            legend: { labels: { color: c.legend, font: { size: 11 } } }
           },
           scales: {
-            x: { ticks: { color: '#94a3b8', font: { size: 10 } }, grid: { color: 'rgba(51,65,85,0.3)' } },
-            y: { position: 'left', ticks: { color: '#94a3b8', font: { size: 10 } }, grid: { color: 'rgba(51,65,85,0.3)' } },
-            y1: { position: 'right', ticks: { color: '#94a3b8', font: { size: 10 } }, grid: { drawOnChartArea: false } }
+            x: { ticks: { color: c.tick, font: { size: 10 } }, grid: { color: c.grid } },
+            y: { position: 'left', ticks: { color: c.tick, font: { size: 10 } }, grid: { color: c.grid } },
+            y1: { position: 'right', ticks: { color: c.tick, font: { size: 10 } }, grid: { drawOnChartArea: false } }
           }
         }
       });
@@ -1457,22 +1595,29 @@
     function updateChart() {
       if (!chartInstance) return;
       const h = state.history;
+      const c = getChartColors();
+      chartInstance.options.plugins.legend.labels.color = c.legend;
+      chartInstance.options.scales.x.ticks.color = c.tick;
+      chartInstance.options.scales.x.grid.color = c.grid;
+      chartInstance.options.scales.y.ticks.color = c.tick;
+      chartInstance.options.scales.y.grid.color = c.grid;
+      chartInstance.options.scales.y1.ticks.color = c.tick;
       chartInstance.data.labels = h.map(x => x.label);
 
       if (activeChartTab === 'debt') {
         chartInstance.data.datasets = [
-          { label: '債務残高 / GDP (%)', data: h.map(x => x.debtRatio), borderColor: '#f59e0b', backgroundColor: 'rgba(245,158,11,0.1)', yAxisID: 'y', tension: 0.3, fill: true },
-          { label: '単年度財政収支 (兆円)', data: h.map(x => x.balance), borderColor: '#38bdf8', yAxisID: 'y1', tension: 0.3 }
+          { label: '債務残高 / GDP (%)', data: h.map(x => x.debtRatio), borderColor: c.debtLine, backgroundColor: c.debtFill, yAxisID: 'y', tension: 0.3, fill: true },
+          { label: '単年度財政収支 (兆円)', data: h.map(x => x.balance), borderColor: c.balanceLine, yAxisID: 'y1', tension: 0.3 }
         ];
       } else if (activeChartTab === 'inflation') {
         chartInstance.data.datasets = [
-          { label: 'インフレ率 (%)', data: h.map(x => x.inflation), borderColor: '#f43f5e', yAxisID: 'y', tension: 0.3 },
-          { label: '政策金利 (%)', data: h.map(x => x.rate), borderColor: '#10b981', yAxisID: 'y1', tension: 0.3 }
+          { label: 'インフレ率 (%)', data: h.map(x => x.inflation), borderColor: c.inflLine, yAxisID: 'y', tension: 0.3 },
+          { label: '政策金利 (%)', data: h.map(x => x.rate), borderColor: c.rateLine, yAxisID: 'y1', tension: 0.3 }
         ];
       } else {
         chartInstance.data.datasets = [
-          { label: '為替レート (対ドル)', data: h.map(x => x.fx), borderColor: '#a78bfa', yAxisID: 'y', tension: 0.3 },
-          { label: '外貨準備 (兆円)', data: h.map(x => x.fxReserve), borderColor: '#38bdf8', yAxisID: 'y1', tension: 0.3 }
+          { label: '為替レート (対ドル)', data: h.map(x => x.fx), borderColor: c.fxLine, yAxisID: 'y', tension: 0.3 },
+          { label: '外貨準備 (兆円)', data: h.map(x => x.fxReserve), borderColor: c.fxResLine, yAxisID: 'y1', tension: 0.3 }
         ];
       }
       chartInstance.update();
@@ -1615,6 +1760,39 @@
       document.getElementById('ultraCModal').classList.add('hidden');
       renderAll();
     };
+
+
+    // ---------- THEME TOGGLE ----------
+    function getSavedTheme() {
+      try {
+        return localStorage.getItem('sovereign_crisis_theme_v1') || 'light';
+      } catch {
+        return 'light';
+      }
+    }
+    function applyTheme(theme) {
+      const normalized = theme === 'dark' ? 'dark' : 'light';
+      document.documentElement.dataset.theme = normalized;
+      try { localStorage.setItem('sovereign_crisis_theme_v1', normalized); } catch {}
+      const isLight = normalized === 'light';
+      document.querySelectorAll('#themeToggleSetupBtn .theme-icon, #themeToggleGameBtn .theme-icon').forEach(el => {
+        el.textContent = isLight ? '🌙' : '☀️';
+      });
+      document.querySelectorAll('#themeToggleSetupBtn .theme-label').forEach(el => {
+        el.textContent = isLight ? 'ダークモード' : 'ライトモード';
+      });
+      document.querySelectorAll('#themeToggleGameBtn .theme-label').forEach(el => {
+        el.textContent = isLight ? 'ダーク' : 'ライト';
+      });
+      if (chartInstance && state) updateChart();
+    }
+    function toggleTheme() {
+      const current = document.documentElement.dataset.theme || 'light';
+      applyTheme(current === 'light' ? 'dark' : 'light');
+    }
+    document.getElementById('themeToggleSetupBtn').onclick = toggleTheme;
+    document.getElementById('themeToggleGameBtn').onclick = toggleTheme;
+    applyTheme(getSavedTheme());
 
     // Init setup screen
     renderSetup();
