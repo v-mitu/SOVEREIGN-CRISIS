@@ -311,6 +311,9 @@
       </div>
     </div>
 
+    <!-- ANNUAL REPORT BANNER -->
+    <div id="annualReportBanner" class="hidden rounded-xl bg-emerald-500/10 border border-emerald-500/35 px-3.5 py-2 text-xs font-bold text-emerald-200 tabular-nums"></div>
+
     <!-- CENTER 2-COLUMN AREA -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-3 flex-1 min-h-0">
 
@@ -434,47 +437,58 @@
         <!-- Budgets -->
         <div class="lg:col-span-5 grid grid-cols-2 sm:grid-cols-4 gap-2">
           <!-- Social Security -->
-          <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2" title="±5兆円刻み。増額で支持率↑・GDP微増、削減で支持率↓。">
+          <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2" title="±1兆円刻み。増額で支持率↑・GDP微増、削減で支持率↓。">
             <div class="flex items-center justify-between mb-1">
               <span class="text-[10px] font-bold text-slate-300">社会保障</span>
               <span id="valSocial" class="text-xs font-black text-white tabular-nums">40兆</span>
             </div>
-            <div class="flex gap-1">
-              <button data-budget="social" data-delta="-5" class="budget-btn flex-1 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[11px] font-bold">-5</button>
-              <button data-budget="social" data-delta="5" class="budget-btn flex-1 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[11px] font-bold">+5</button>
+            <div class="grid grid-cols-4 gap-1">
+              <button data-budget="social" data-delta="-5" class="budget-btn py-1 rounded bg-slate-800 text-[10px] font-bold">-5</button>
+              <button data-budget="social" data-delta="-1" class="budget-btn py-1 rounded bg-slate-800 text-[10px] font-bold">-1</button>
+              <button data-budget="social" data-delta="1" class="budget-btn py-1 rounded bg-slate-800 text-[10px] font-bold">+1</button>
+              <button data-budget="social" data-delta="5" class="budget-btn py-1 rounded bg-slate-800 text-[10px] font-bold">+5</button>
             </div>
+
           </div>
           <!-- Public Works -->
-          <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2" title="±5兆円刻み。景気下支えと支持率に影響。">
+          <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2" title="±1兆円刻み。景気下支えと支持率に影響。">
             <div class="flex items-center justify-between mb-1">
               <span class="text-[10px] font-bold text-slate-300">公共事業</span>
               <span id="valPublic" class="text-xs font-black text-white tabular-nums">20兆</span>
             </div>
-            <div class="flex gap-1">
-              <button data-budget="public" data-delta="-5" class="budget-btn flex-1 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[11px] font-bold">-5</button>
-              <button data-budget="public" data-delta="5" class="budget-btn flex-1 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[11px] font-bold">+5</button>
+            <div class="grid grid-cols-4 gap-1">
+              <button data-budget="public" data-delta="-5" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">-5</button>
+              <button data-budget="public" data-delta="-1" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">-1</button>
+              <button data-budget="public" data-delta="1" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">+1</button>
+              <button data-budget="public" data-delta="5" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">+5</button>
             </div>
+
           </div>
           <!-- Future Investment -->
-          <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2" title="±5兆円刻み。初期値超過分が3〜5年後のGDP成長率を押し上げ、人口・高齢化にも好影響。">
+          <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2" title="±1兆円刻み。初期値超過分が3〜5年後のGDP成長率を押し上げ、人口・高齢化にも好影響。">
             <div class="flex items-center justify-between mb-1">
               <span class="text-[10px] font-bold text-emerald-300">未来投資</span>
               <span id="valFuture" class="text-xs font-black text-emerald-400 tabular-nums">10兆</span>
             </div>
-            <div class="flex gap-1">
-              <button data-budget="future" data-delta="-5" class="budget-btn flex-1 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[11px] font-bold">-5</button>
-              <button data-budget="future" data-delta="5" class="budget-btn flex-1 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[11px] font-bold">+5</button>
+            <div class="grid grid-cols-4 gap-1">
+              <button data-budget="future" data-delta="-5" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">-5</button>
+              <button data-budget="future" data-delta="-1" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">-1</button>
+              <button data-budget="future" data-delta="1" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">+1</button>
+              <button data-budget="future" data-delta="5" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">+5</button>
             </div>
+
           </div>
           <!-- Defense -->
-          <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2" title="±5兆円刻み。地政学リスクやイベント被害の緩和に関与。">
+          <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2" title="±1兆円刻み。地政学リスクやイベント被害の緩和に関与。">
             <div class="flex items-center justify-between mb-1">
               <span class="text-[10px] font-bold text-slate-300">防衛費</span>
               <span id="valDefense" class="text-xs font-black text-white tabular-nums">8兆</span>
             </div>
-            <div class="flex gap-1">
-              <button data-budget="defense" data-delta="-5" class="budget-btn flex-1 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[11px] font-bold">-5</button>
-              <button data-budget="defense" data-delta="5" class="budget-btn flex-1 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[11px] font-bold">+5</button>
+            <div class="grid grid-cols-4 gap-1">
+              <button data-budget="defense" data-delta="-5" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">-5</button>
+              <button data-budget="defense" data-delta="-1" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">-1</button>
+              <button data-budget="defense" data-delta="1" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">+1</button>
+              <button data-budget="defense" data-delta="5" class="budget-btn py-1 rounded bg-slate-800 hover:bg-slate-700 text-[10px] font-bold">+5</button>
             </div>
           </div>
         </div>
@@ -525,6 +539,17 @@
       </div>
     </div>
   </div>
+  <!-- 中断確認モーダル（HTMLに追加） -->
+    <div id="abortModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
+      <div class="w-full max-w-md glass-panel rounded-2xl p-5 border border-rose-500/40 space-y-4">
+        <h2 class="text-base font-black text-rose-400">⚠️ 現在の任期を中断しますか？</h2>
+        <p id="abortSummary" class="text-xs text-slate-300 leading-relaxed"></p>
+        <div class="flex justify-end gap-2">
+          <button id="cancelAbortBtn" class="px-4 py-2 rounded-lg bg-slate-800 text-xs font-bold">続けてプレイ</button>
+          <button id="confirmAbortBtn" class="px-4 py-2 rounded-lg bg-rose-600 text-white text-xs font-black">中断して戻る</button>
+        </div>
+      </div>
+    </div>
 
   <!-- Quick Operation Reference Modal -->
   <div id="guideModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
@@ -1193,152 +1218,169 @@
     }
 
     // ---------- TURN END PIPELINE ----------
+        let isAdvancingTurn = false;
+
     function executeTurn() {
+      if (isAdvancingTurn) return;
       if (state.pendingEvent) {
         showToast('先に右側の緊急イベントの選択肢を決断してください！');
         return;
       }
 
-      // Track achievement stats
-      if (draft.taxRate > state.maxTaxSeen) state.maxTaxSeen = draft.taxRate;
-      if (draft.taxRate < state.minTaxSeen) state.minTaxSeen = draft.taxRate;
-      if (draft.rate > state.maxRateSeen) state.maxRateSeen = draft.rate;
-      if (state.turn % 4 === 0 && (draft.social - state.social >= 5 || draft.public - state.public >= 5)) {
-        state.porkCount++;
-      }
+      isAdvancingTurn = true;
+      const nextBtn = document.getElementById('nextTurnBtn');
+      nextBtn.disabled = true;
+      nextBtn.textContent = '集計中...';
 
-      const fc = computeForecast(state, draft);
-      const prevFx = state.fx;
+      const prevYear = state.year;
+      const prevTurn = state.turn;
+      const prevDebtRatio = (state.debt / state.gdp) * 100;
+      const prevApproval = state.approval;
 
-      // Book future investment GDP boosts for +3, +4, +5 years
-      const futureExcess = Math.max(0, draft.future - state.baseFuture);
-      if (futureExcess > 0) {
-        let boost = (futureExcess / 5) * 0.5;
-        if (state.pledgeId === 'science') boost *= 2.0;
-        if (state.trend.id === 'ai') boost *= 1.5;
-        [3, 4, 5].forEach(offset => {
-          const target = state.turn + offset;
-          state.scheduledBoosts[target] = (state.scheduledBoosts[target] || 0) + boost;
-        });
-      }
-      state.futureHistory.push(draft.future);
-
-      // Commit policy values
-      state.rate = draft.rate;
-      state.taxRate = draft.taxRate;
-      state.social = draft.social;
-      state.public = draft.public;
-      state.future = draft.future;
-      state.defense = draft.defense;
-
-      // Update refinancing lag queue
-      state.refiBuckets.shift();
-      state.refiBuckets.push(fc.newEffRate);
-
-      // Update Macro
-      state.inflation = Number(fc.inflation.toFixed(1));
-      state.fx = Number(fc.fx.toFixed(1));
-      state.approval = Number(fc.approval.toFixed(1));
-      if (state.freezePenaltyYears > 0) state.approval = 5.0;
-
-      // Debt & GDP update
-      state.debt = Math.max(0, state.debt - fc.balance);
-      state.gdp = Math.max(20, state.gdp * (1 + fc.growth / 100));
-      state.otherTax = Math.max(5, state.otherTax * (1 + fc.growth / 100));
-
-      // FX Debt Revaluation (Hellenia / Formosa)
-      if (state.fxDebtRatio > 0 && state.fx > prevFx) {
-        const fxDeltaRatio = (state.fx - prevFx) / prevFx;
-        const fxExtraDebt = state.debt * state.fxDebtRatio * fxDeltaRatio;
-        state.debt += fxExtraDebt;
-        if (fxExtraDebt > 1) {
-          state.logs.unshift(`💱 通貨安により外貨建て債務が +${fxExtraDebt.toFixed(1)}兆円 膨張しました。`);
+            try {
+        // Track achievement stats
+        if (draft.taxRate > state.maxTaxSeen) state.maxTaxSeen = draft.taxRate;
+        if (draft.taxRate < state.minTaxSeen) state.minTaxSeen = draft.taxRate;
+        if (draft.rate > state.maxRateSeen) state.maxRateSeen = draft.rate;
+        if (state.turn % 4 === 0 && (draft.social - state.social >= 5 || draft.public - state.public >= 5)) {
+          state.porkCount++;
         }
-      }
 
-      // Rating recalculation based on Debt/GDP
-      const debtRatio = (state.debt / state.gdp) * 100;
-      if (debtRatio <= 80) state.rating = 'AAA';
-      else if (debtRatio <= 120) state.rating = 'AA';
-      else if (debtRatio <= 220) state.rating = 'A';
-      else if (debtRatio <= 250) state.rating = 'BBB';
-      else if (debtRatio <= 280) state.rating = 'BB';
-      else if (debtRatio <= 300) state.rating = 'B';
-      else if (debtRatio <= 330) state.rating = 'C';
-      else state.rating = 'D';
+        const fc = computeForecast(state, draft);
+        const prevFx = state.fx;
 
-      if (state.inflation > 10 && state.rating !== 'D') {
-        shiftRating(state, 1);
-      }
-
-      // Streak counters
-      state.fxZeroStreak = state.fxReserve <= 0 ? state.fxZeroStreak + 1 : 0;
-      state.stagStreak = (state.inflation >= 3.0 && fc.growth < 0) ? state.stagStreak + 1 : 0;
-
-      // Auto annual costs
-      if (state.autoSocial > 0) state.social += state.autoSocial;
-      if (state.autoDefense > 0) state.defense += state.autoDefense;
-      if (state.trend.id === 'coldwar') state.defense += 1.0;
-
-      // IMF forced austerity countdown
-      if (state.imfLockYears > 0) {
-        state.imfLockYears--;
-        if (state.imfLockYears === 0) {
-          state.logs.unshift('✅ IMFの5年間緊縮管理プログラムが終了しました。');
+        const futureExcess = Math.max(0, draft.future - state.baseFuture);
+        if (futureExcess > 0) {
+          let boost = (futureExcess / 5) * 0.5;
+          if (state.pledgeId === 'science') boost *= 2.0;
+          if (state.trend.id === 'ai') boost *= 1.5;
+          [3, 4, 5].forEach(offset => {
+            const target = state.turn + offset;
+            state.scheduledBoosts[target] = (state.scheduledBoosts[target] || 0) + boost;
+          });
         }
-      }
-      if (state.printPenaltyYears > 0) state.printPenaltyYears--;
-      if (state.freezePenaltyYears > 0) state.freezePenaltyYears--;
+        state.futureHistory.push(draft.future);
 
-      // Reset event delta
-      state.eventGdpDelta = 0;
+        state.rate = draft.rate;
+        state.taxRate = draft.taxRate;
+        state.social = draft.social;
+        state.public = draft.public;
+        state.future = draft.future;
+        state.defense = draft.defense;
 
-      // Record history
-      pushHistory(fc.balance, fc.growth);
+        state.refiBuckets.shift();
+        state.refiBuckets.push(fc.newEffRate);
 
-      // Game Over Checks
-      if (state.inflation >= 50) return finishGame(false, 'ハイパーインフレ崩壊', `物価上昇率が ${state.inflation.toFixed(1)}% に達し、通貨の信認が完全崩壊しました。`, true);
-      if (state.rating === 'D') return finishGame(false, '国家破産（デフォルト）', '格付けがDに転落し、国債市場が完全に凍結しました。');
-      if (state.fxZeroStreak >= 2) return finishGame(false, '国家破産（外貨枯渇）', '外貨準備が2年連続でゼロ以下となり、対外決済が不能になりました。');
-      if (state.approval < state.riotThreshold && state.freezePenaltyYears === 0) {
-        return finishGame(false, '政権崩壊（暴動発生）', `支持率が暴動ライン（${state.riotThreshold}%）を下回り、内閣総辞職に追い込まれました。`);
-      }
-      if (state.stagStreak >= 3) return finishGame(false, '経済の完全停止（スタグフレーション）', '物価高とマイナス成長が3年連続で続き、経済社会が麻痺しました。');
+        state.inflation = Number(fc.inflation.toFixed(1));
+        state.fx = Number(fc.fx.toFixed(1));
+        state.approval = Number(fc.approval.toFixed(1));
+        if (state.freezePenaltyYears > 0) state.approval = 5.0;
 
-      // Census & General Election (Turns 4, 8, 12, 16, 20)
-      if (state.turn % 4 === 0) {
-        const last4Future = state.futureHistory.slice(-4);
-        const avgFuture = last4Future.reduce((a, b) => a + b, 0) / last4Future.length;
-        if (avgFuture >= 15) state.population += 100;
-        else if (avgFuture <= 5) state.population = Math.max(1000, state.population - 200);
+        state.debt = Math.max(0, state.debt - fc.balance);
+        state.gdp = Math.max(20, state.gdp * (1 + fc.growth / 100));
+        state.otherTax = Math.max(5, state.otherTax * (1 + fc.growth / 100));
 
-        const agingInc = (state.nationId === 'mizuho' && avgFuture >= 15) ? 0.5 : state.agingStep;
-        state.aging += agingInc;
-        state.social += agingInc * 1.5;
-
-        if (state.approval < state.electionThreshold) {
-          return finishGame(false, '政権崩壊（総選挙敗北）', `第${state.turn/4}回総選挙で支持率が ${state.approval.toFixed(1)}% に留まり、合格ライン（${state.electionThreshold}%）を下回りました。`);
+        if (state.fxDebtRatio > 0 && state.fx > prevFx) {
+          const fxDeltaRatio = (state.fx - prevFx) / prevFx;
+          const fxExtraDebt = state.debt * state.fxDebtRatio * fxDeltaRatio;
+          state.debt += fxExtraDebt;
+          if (fxExtraDebt > 1) {
+            state.logs.unshift(`💱 通貨安により外貨建て債務が +${fxExtraDebt.toFixed(1)}兆円 膨張しました。`);
+          }
         }
-        state.logs.unshift(`🗳️【総選挙勝利】支持率 ${state.approval.toFixed(1)}% で信任！高齢化率 +${agingInc.toFixed(1)}%`);
-      }
 
-      // Check 20-Turn Clear
-      if (state.turn >= 20) {
-        return finishGame(true, '20年間の任期満了！', '激動の20年間を生き抜き、国家破産と政権崩壊を回避しました。');
-      }
+        const debtRatio = (state.debt / state.gdp) * 100;
+        if (debtRatio <= 80) state.rating = 'AAA';
+        else if (debtRatio <= 120) state.rating = 'AA';
+        else if (debtRatio <= 220) state.rating = 'A';
+        else if (debtRatio <= 250) state.rating = 'BBB';
+        else if (debtRatio <= 280) state.rating = 'BB';
+        else if (debtRatio <= 300) state.rating = 'B';
+        else if (debtRatio <= 330) state.rating = 'C';
+        else state.rating = 'D';
 
-      // Advance Turn
-      state.turn++;
-      state.year++;
-      if (state.turn > 1) {
-        document.getElementById('firstYearBanner').classList.add('hidden');
-      }
-      if ([1, 6, 11, 16].includes(state.turn)) drawTrend();
-      maybeTriggerEvent();
+        if (state.inflation > 10 && state.rating !== 'D') {
+          shiftRating(state, 1);
+        }
 
-      resetDraft();
-      renderAll();
+        state.fxZeroStreak = state.fxReserve <= 0 ? state.fxZeroStreak + 1 : 0;
+        state.stagStreak = (state.inflation >= 3.0 && fc.growth < 0) ? state.stagStreak + 1 : 0;
+
+        if (state.autoSocial > 0) state.social += state.autoSocial;
+        if (state.autoDefense > 0) state.defense += state.autoDefense;
+        if (state.trend.id === 'coldwar') state.defense += 1.0;
+
+        if (state.imfLockYears > 0) {
+          state.imfLockYears--;
+          if (state.imfLockYears === 0) {
+            state.logs.unshift('✅ IMFの5年間緊縮管理プログラムが終了しました。');
+          }
+        }
+        if (state.printPenaltyYears > 0) state.printPenaltyYears--;
+        if (state.freezePenaltyYears > 0) state.freezePenaltyYears--;
+
+        state.eventGdpDelta = 0;
+        pushHistory(fc.balance, fc.growth);
+
+        // Game Over Checks（終了時は return してバナー更新をスキップ）
+        if (state.inflation >= 50) return finishGame(false, 'ハイパーインフレ崩壊', `物価上昇率が ${state.inflation.toFixed(1)}% に達し、通貨の信認が完全崩壊しました。`, true);
+        if (state.rating === 'D') return finishGame(false, '国家破産（デフォルト）', '格付けがDに転落し、国債市場が完全に凍結しました。');
+        if (state.fxZeroStreak >= 2) return finishGame(false, '国家破産（外貨枯渇）', '外貨準備が2年連続でゼロ以下となり、対外決済が不能になりました。');
+        if (state.approval < state.riotThreshold && state.freezePenaltyYears === 0) {
+          return finishGame(false, '政権崩壊（暴動発生）', `支持率が暴動ライン（${state.riotThreshold}%）を下回り、内閣総辞職に追い込まれました。`);
+        }
+        if (state.stagStreak >= 3) return finishGame(false, '経済の完全停止（スタグフレーション）', '物価高とマイナス成長が3年連続で続き、経済社会が麻痺しました。');
+
+        if (state.turn % 4 === 0) {
+          const last4Future = state.futureHistory.slice(-4);
+          const avgFuture = last4Future.reduce((a, b) => a + b, 0) / last4Future.length;
+          if (avgFuture >= 15) state.population += 100;
+          else if (avgFuture <= 5) state.population = Math.max(1000, state.population - 200);
+
+          const agingInc = (state.nationId === 'mizuho' && avgFuture >= 15) ? 0.5 : state.agingStep;
+          state.aging += agingInc;
+          state.social += agingInc * 1.5;
+
+          if (state.approval < state.electionThreshold) {
+            return finishGame(false, '政権崩壊（総選挙敗北）', `第${state.turn/4}回総選挙で支持率が ${state.approval.toFixed(1)}% に留まり、合格ライン（${state.electionThreshold}%）を下回りました。`);
+          }
+          state.logs.unshift(`🗳️【総選挙勝利】支持率 ${state.approval.toFixed(1)}% で信任！高齢化率 +${agingInc.toFixed(1)}%`);
+        }
+
+        if (state.turn >= 20) {
+          return finishGame(true, '20年間の任期満了！', '激動の20年間を生き抜き、国家破産と政権崩壊を回避しました。');
+        }
+
+        state.turn++;
+        state.year++;
+        if (state.turn > 1) {
+          document.getElementById('firstYearBanner').classList.add('hidden');
+        }
+        if ([1, 6, 11, 16].includes(state.turn)) drawTrend();
+        maybeTriggerEvent();
+
+        resetDraft();
+        renderAll();
+
+        const nextDebtRatio = (state.debt / state.gdp) * 100;
+        const dRatio = nextDebtRatio - prevDebtRatio;
+        const dAppr = state.approval - prevApproval;
+        const banner = document.getElementById('annualReportBanner');
+        banner.textContent =
+          `📅 ${prevYear}年→${state.year}年（${prevTurn}→${state.turn}年目）へ進行：債務/GDP ${dRatio >= 0 ? '+' : ''}${dRatio.toFixed(1)}pt ／ 支持率 ${dAppr >= 0 ? '+' : ''}${dAppr.toFixed(1)}pt`;
+        banner.classList.remove('hidden');
+      } finally {
+
+        setTimeout(() => {
+          isAdvancingTurn = false;
+          if (nextBtn) {
+            nextBtn.textContent = '次の年へ進む →';
+            nextBtn.disabled = false;
+          }
+        }, 600);
+      }
     }
+
 
     function pushHistory(balance, growth = state.baseGrowth) {
       state.history.push({
@@ -1642,15 +1684,30 @@
     // ---------- EVENT BINDINGS ----------
     document.getElementById('startGameBtn').onclick = startGame;
     document.getElementById('nextTurnBtn').onclick = executeTurn;
-    document.getElementById('backToTitleBtn').onclick = () => {
+    
+
+        document.getElementById('backToTitleBtn').onclick = () => {
+      if (!state) return;
+      const ratio = ((state.debt / state.gdp) * 100).toFixed(1);
+      document.getElementById('abortSummary').textContent =
+        `${state.year}年（${state.turn}/20年目）／ 支持率 ${state.approval.toFixed(1)}% ／ 債務/GDP ${ratio}%。進行中のデータは破棄されます。`;
+      document.getElementById('abortModal').classList.remove('hidden');
+    };
+    document.getElementById('cancelAbortBtn').onclick = () => {
+      document.getElementById('abortModal').classList.add('hidden');
+    };
+    document.getElementById('confirmAbortBtn').onclick = () => {
+      document.getElementById('abortModal').classList.add('hidden');
       document.getElementById('gameScreen').classList.add('hidden');
       document.getElementById('setupScreen').classList.remove('hidden');
     };
+
     document.getElementById('retryBtn').onclick = () => {
       document.getElementById('resultModal').classList.add('hidden');
       document.getElementById('gameScreen').classList.add('hidden');
       document.getElementById('setupScreen').classList.remove('hidden');
     };
+
 
     // Archive modal
     document.getElementById('openArchiveBtn').onclick = () => { renderArchive(); document.getElementById('archiveModal').classList.remove('hidden'); };
@@ -1692,7 +1749,8 @@
       btn.onclick = () => {
         const key = btn.dataset.budget;
         const delta = Number(btn.dataset.delta);
-        draft[key] = Math.max(0, draft[key] + delta);
+        // 自動増加で小数が出ても1兆円単位で扱えるように丸め込み
+        draft[key] = Math.max(0, Number((draft[key] + delta).toFixed(1)));
         renderAll();
       };
     });
